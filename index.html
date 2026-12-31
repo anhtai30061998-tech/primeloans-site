@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PrimeLoans Ads Manager — Marketing Analytics &amp; Campaign Governance</title>
-  <meta name="description" content="PrimeLoans Ads Manager is a campaign analytics, reporting, and Google Ads API management platform operated by PrimeLoans." />
+  <title>PrimeLoans — Digital Marketing &amp; PrimeLoans Ads Manager</title>
+  <meta name="description" content="Official website of PrimeLoans (primeloans.site) — digital customer acquisition, performance marketing, and PrimeLoans Ads Manager for Google Ads API operations." />
+  <link rel="icon" type="image/png" href="/logo.png" />
   <style>
     :root {
       --bg: #0b1120;
       --surface: #111827;
-      --surface-2: #1e293b;
       --border: #273449;
       --text: #f8fafc;
       --muted: #94a3b8;
@@ -21,49 +21,44 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
     header {
       border-bottom: 1px solid var(--border);
-      background: rgba(11, 17, 32, 0.9);
+      background: rgba(11, 17, 32, 0.92);
       position: sticky;
       top: 0;
       backdrop-filter: blur(8px);
+      z-index: 10;
     }
     .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 70px;
       gap: 16px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-weight: 700;
       font-size: 1.05rem;
       color: var(--text);
     }
-    .brand-badge {
-      width: 32px;
-      height: 32px;
+    .brand img {
+      width: 36px;
+      height: 36px;
       border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      color: #fff;
-      font-size: 0.95rem;
+      display: block;
     }
     .nav-links { display: flex; gap: 22px; font-size: 0.95rem; flex-wrap: wrap; }
     .nav-links a { color: var(--muted); }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
-    .hero { padding: 84px 0 64px; text-align: center; }
+    .hero { padding: 80px 0 56px; text-align: center; }
     .pill {
       display: inline-block;
       padding: 6px 14px;
@@ -76,16 +71,16 @@
       margin-bottom: 20px;
     }
     h1 {
-      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
       line-height: 1.15;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       letter-spacing: -0.02em;
     }
     .hero p {
-      max-width: 720px;
-      margin: 0 auto 32px;
+      max-width: 740px;
+      margin: 0 auto 30px;
       color: var(--muted);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
     }
     .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
     .btn {
@@ -105,9 +100,9 @@
       color: var(--text);
     }
     .btn:hover { opacity: 0.92; text-decoration: none; }
-    section { padding: 56px 0; }
-    h2 { font-size: 1.75rem; margin-bottom: 12px; }
-    .section-sub { color: var(--muted); margin-bottom: 32px; max-width: 700px; }
+    section { padding: 48px 0; }
+    h2 { font-size: 1.65rem; margin-bottom: 12px; }
+    .section-sub { color: var(--muted); margin-bottom: 28px; max-width: 740px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -119,8 +114,16 @@
       border-radius: 14px;
       padding: 24px;
     }
-    .card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .card h3 { font-size: 1.08rem; margin-bottom: 10px; }
     .card p { color: var(--muted); font-size: 0.95rem; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+    .info-row { margin-bottom: 10px; color: var(--muted); font-size: 0.95rem; }
+    .info-row strong { color: var(--text); }
     .compliance-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -132,7 +135,7 @@
     footer {
       border-top: 1px solid var(--border);
       padding: 36px 0;
-      margin-top: 40px;
+      margin-top: 36px;
       color: var(--muted);
       font-size: 0.9rem;
     }
@@ -150,12 +153,13 @@
   <header>
     <div class="container nav">
       <a class="brand" href="/">
-        <span class="brand-badge">P</span>
-        <span>PrimeLoans Ads Manager</span>
+        <img src="/logo.png" alt="PrimeLoans Logo" />
+        <span>PrimeLoans</span>
       </a>
       <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#security">Data &amp; Security</a>
+        <a href="#about">About Company</a>
+        <a href="#platform">Ads Manager</a>
+        <a href="#security">Security</a>
         <a href="/privacy-policy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
         <a href="#contact">Contact</a>
@@ -165,40 +169,65 @@
 
   <main class="container">
     <section class="hero">
-      <span class="pill">Google Ads API Integration Platform</span>
-      <h1>PrimeLoans Ads Manager</h1>
+      <span class="pill">Official Website &middot; PrimeLoans (primeloans.site)</span>
+      <h1>PrimeLoans &amp; PrimeLoans Ads Manager</h1>
       <p>
-        Centralized campaign analytics, budget monitoring, and automated reporting platform operated by
-        <strong>PrimeLoans</strong> (<code>primeloans.site</code>). Built to manage authorized Google Ads accounts
-        securely using official OAuth 2.0 authentication and the Google Ads API.
+        <strong>PrimeLoans</strong> is a digital marketing and online customer-acquisition organization specializing in
+        financial comparison and lead-generation campaigns. We operate <strong>PrimeLoans Ads Manager</strong>, our
+        internal-only advertising automation and analytics platform integrated with the official Google Ads API.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#features">Explore Capabilities</a>
-        <a class="btn btn-secondary" href="/privacy-policy">Read Privacy Policy</a>
+        <a class="btn btn-primary" href="#about">About PrimeLoans</a>
+        <a class="btn btn-secondary" href="/privacy-policy">Privacy Policy</a>
       </div>
     </section>
 
-    <section id="features">
-      <h2>Core Platform Capabilities</h2>
+    <section id="about">
+      <div class="card">
+        <h2>About PrimeLoans</h2>
+        <p style="margin-top: 10px;">
+          <strong>PrimeLoans</strong> manages proprietary online performance-marketing campaigns connecting consumers with
+          personal finance and lending information. Our internal marketing and engineering team operates Google Ads accounts
+          owned by PrimeLoans to measure acquisition efficiency, optimize campaign spend, and ensure strict adherence to
+          Google Ads Advertising Policies.
+        </p>
+        <div class="info-grid">
+          <div>
+            <div class="info-row"><strong>Company Name:</strong> PrimeLoans</div>
+            <div class="info-row"><strong>Official Website:</strong> <a href="https://primeloans.site">https://primeloans.site</a></div>
+            <div class="info-row"><strong>Application Name:</strong> PrimeLoans Ads Manager</div>
+          </div>
+          <div>
+            <div class="info-row"><strong>Primary Contact Email:</strong> <a href="mailto:admin@primeloans.site">admin@primeloans.site</a></div>
+            <div class="info-row"><strong>Operating Region:</strong> Vietnam</div>
+            <div class="info-row"><strong>Access Model:</strong> Internal-only organization platform (not for external third parties)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform">
+      <h2>PrimeLoans Ads Manager Capabilities</h2>
       <p class="section-sub">
-        PrimeLoans Ads Manager streamlines daily advertising operations, reporting accuracy, and spend governance across authorized accounts.
+        Built exclusively for PrimeLoans' internal marketing operations team to streamline reporting, budget governance,
+        keyword research, and multi-campaign administration via the Google Ads API.
       </p>
       <div class="grid">
         <div class="card">
           <h3>Performance Reporting</h3>
-          <p>Consolidates impressions, clicks, conversions, and return on ad spend (ROAS) into standardized daily dashboards.</p>
+          <p>Consolidates impressions, clicks, conversions, and ROAS across internal accounts using Google Ads API SearchStream.</p>
         </div>
         <div class="card">
-          <h3>Budget &amp; Spend Controls</h3>
-          <p>Monitors pacing against monthly budgets and alerts marketing administrators to anomalies or overspend risks.</p>
+          <h3>Campaign &amp; Budget Governance</h3>
+          <p>Monitors daily pacing against internal targets and manages Search, Performance Max, Display, Video, Shopping, Demand Gen, and App campaigns.</p>
         </div>
         <div class="card">
-          <h3>Campaign Management</h3>
-          <p>Supports structured campaign updates, keyword audits, and ad status management through authorized Google Ads API calls.</p>
+          <h3>Keyword Planning</h3>
+          <p>Automates search-volume forecasting and negative keyword auditing via KeywordPlanIdeaService for internal media planning.</p>
         </div>
         <div class="card">
-          <h3>OAuth 2.0 Access Control</h3>
-          <p>Connects strictly to Google Ads accounts explicitly authorized by account owners via Google OAuth 2.0 consent.</p>
+          <h3>Account Administration</h3>
+          <p>Manages internal sub-account structures, labels, and OAuth 2.0 role-based access under the PrimeLoans organization.</p>
         </div>
       </div>
     </section>
@@ -210,24 +239,26 @@
           PrimeLoans Ads Manager adheres strictly to the
           <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
             Google API Services User Data Policy
-          </a>, including the Limited Use requirements.
+          </a>, including the Limited Use requirements, and the Google Ads API Terms and Conditions.
         </p>
         <ul>
-          <li>We request only the minimum Google Ads API permissions required for campaign reporting and management.</li>
-          <li>OAuth tokens and retrieved reporting data are encrypted in transit (HTTPS/TLS) and at rest.</li>
+          <li>Access is restricted strictly to authorized PrimeLoans personnel authenticated under <code>@primeloans.site</code>.</li>
+          <li>OAuth tokens and reporting data are encrypted in transit (HTTPS/TLS) and at rest.</li>
           <li>Google user data is never sold, rented, or shared with unauthorized third parties.</li>
-          <li>Authorized users may revoke access at any time via their Google Account permissions or by emailing <a href="mailto:admin@primeloans.site">admin@primeloans.site</a>.</li>
+          <li>Authorized users may revoke access at any time via Google Account permissions or by emailing <a href="mailto:admin@primeloans.site">admin@primeloans.site</a>.</li>
         </ul>
       </div>
     </section>
 
     <section id="contact">
       <div class="card">
-        <h2>Contact &amp; Support</h2>
-        <p style="color: var(--muted); margin-top: 8px;">
-          Operated by <strong>PrimeLoans</strong>.<br />
-          For technical support, OAuth verification inquiries, or data deletion requests, contact:
-          <a href="mailto:admin@primeloans.site">admin@primeloans.site</a>
+        <h2>Official Contact &amp; Compliance Inquiries</h2>
+        <p style="margin-top: 8px;">
+          <strong>Company:</strong> PrimeLoans<br />
+          <strong>Official Website:</strong> <a href="https://primeloans.site">https://primeloans.site</a><br />
+          <strong>Primary Contact &amp; API Compliance Email:</strong> <a href="mailto:admin@primeloans.site">admin@primeloans.site</a><br />
+          <strong>Privacy Policy:</strong> <a href="https://primeloans.site/privacy-policy">https://primeloans.site/privacy-policy</a><br />
+          <strong>Terms of Service:</strong> <a href="https://primeloans.site/terms">https://primeloans.site/terms</a>
         </p>
       </div>
     </section>
